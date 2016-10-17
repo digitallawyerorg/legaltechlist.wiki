@@ -2,8 +2,8 @@ The admin interface for the Legal Tech Index includes a bulk uploader.  This gui
 
 Rules:
 1. The upload accepts CSV formatted files.  
-2.  The first (header) row must be a CSV formatted list of fields in the document
-3.  The required fields below must be populated for each row.
+2. The first (header) row must be a CSV formatted list of fields in the document
+3. The required fields below must be populated for each row.
 
 
 The following fields must be included (required fields are marked with a *):
