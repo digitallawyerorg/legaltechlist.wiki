@@ -6,7 +6,7 @@ The admin interface for the Legal Tech Index includes a bulk uploader.  This gui
 1. The required fields below must be populated for each row.
 
 
-# Import Fields (required fields are marked with a *)
+# Import Fields (required = *)
 
 * contact_name,
 * contact_email,
