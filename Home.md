@@ -2,4 +2,4 @@ Welcome to the legaltechlist wiki!
 
 Contents:
 
-* [Bulk Uploads]
+* [[Bulk Uploads|bulk_uploads]]
